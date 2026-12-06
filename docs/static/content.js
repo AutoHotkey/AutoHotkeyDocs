@@ -353,7 +353,7 @@ function setupUserSettings() {
 function setupSiteHost() {
   const host = this;
   host.cache = cache;
-  host.template = '<div class="lyt_head" role="banner"><button class="lyt_skipnav" aria-label="Skip navigation"><span inert data-translate>Skip navigation</span></button><div class="lyt_area"><div class="lyt_tab_row"><ul><li><button data-translate title="Shortcut: ALT+C" aria-label="Content tab"><span inert data-translate>C̲ontent</span></button></li><li><button data-translate title="Shortcut: ALT+N" aria-label="Index tab"><span inert data-translate>In̲dex</span></button></li><li><button data-translate title="Shortcut: ALT+S" aria-label="Search tab"><span inert data-translate>S̲earch</span></button></li></ul></div><div class="lyt_sidebar_toggle"><ul><li><button title="Hide or show the sidebar" data-translate><span inert>Ξ</span></button></li></ul></div><div class="lyt_tools"><div class="online"><ul><li class="home"><a href="#" title="Go to the homepage" data-translate><span inert>Δ</span></a></li><li class="language dropdown closed"><button></button><ul class="selected"></ul></li><li class="version dropdown closed"><button></button><ul class="selected"></ul></li><li class="edit"><a href="#" target="_blank" title="Edit this document on GitHub" data-translate><span inert>E</span></a></li></ul></div><div class="chm"><ul><li class="back"><button title="Go back" data-translate><span inert>◄</span></button></li><li class="forward"><button title="Go forward" data-translate><span inert>►</span></button></li><li class="zoom"><button title="Change the font size" data-translate><span inert>Z</span></button></li><li class="print"><button title="Print this document" data-translate><span inert>P</span></button></li><li class="browser"><a href="#" target="_blank" title="Open this document in the default browser (requires internet connection). Middle-click to copy the link address." data-translate><span inert>¬</span></a></li></ul></div><div class="main"><ul><li class="color"><button title="Use the dark or light scheme" data-translate><span inert>C</span></button></li><li class="settings"><button title="Open the help settings" data-translate><span inert>Ѕ</span></button></li></ul></div></div></div></div><div class="lyt_main"><div class="lyt_left" role="navigation"><div class="lyt_tab_page_toc hidden"></div><div class="lyt_tab_page_index hidden"><div class="lyt_input"><input type="search" placeholder="Search" data-translate /></div><div class="lyt_select"><select size="1" class="lyt_select_empty"><option value="-1" selected data-translate>Unfiltered</option><option value="0" data-translate>Directives</option><option value="1" data-translate>Built-in Variables</option><option value="2" data-translate>Built-in Functions</option><option value="3" data-translate>Control Flow Statements</option><option value="4" data-translate>Operators</option><option value="5" data-translate>Declarations</option><option value="6" data-translate>Built-in Classes</option><option value="7" data-translate>Built-in Methods/Properties</option><option value="99" data-translate>Ahk2Exe Compiler</option></select></div><div class="lyt_list"></div></div><div class="lyt_tab_page_search hidden"><div class="lyt_input"><input type="search" placeholder="Search" data-translate /></div><div class="lyt_list"></div><div class="lyt_checkbox"><input type="checkbox" id="highlightSearchTerms"><label for="highlightSearchTerms"><span inert data-translate>Highlight search terms</span></label><div class="lyt_updown" title="Go to previous/next occurrence" data-translate><div class="lyt_updown_up"><div class="triangle-up"></div></div><div class="lyt_updown_down"><div class="triangle-down"></div></div></div></div></div><div class="lyt_load"><div class="lds-dual-ring"></div></div><div class="lyt_quick"><button class="lyt_quick_head" title="Collapse or uncollapse the quick reference" data-translate><div class="chevron"></div><span inert data-translate>Quick reference</span></button><div class="lyt_quick_main"></div></div></div><div class="lyt_dragbar"></div><div class="lyt_right"><div class="lyt_load"><div class="lds-dual-ring"></div></div><iframe class="lyt_frame hidden" frameborder="0" src="about:blank" role="main"></iframe></div></div>';
+  host.template = '<div class="lyt_head" role="banner"><button class="lyt_skipnav" aria-label="Skip navigation" data-translate><span inert>Skip navigation</span></button><div class="lyt_area"><div class="lyt_tab_row"><ul><li><button data-translate title="Shortcut: ALT+C" aria-label="Content tab"><span inert>C̲ontent</span></button></li><li><button data-translate title="Shortcut: ALT+N" aria-label="Index tab"><span inert>In̲dex</span></button></li><li><button data-translate title="Shortcut: ALT+S" aria-label="Search tab"><span inert>S̲earch</span></button></li></ul></div><div class="lyt_sidebar_toggle"><ul><li><button title="Hide or show the sidebar" data-translate><span inert>Ξ</span></button></li></ul></div><div class="lyt_tools"><div class="online"><ul><li class="home"><a href="#" title="Go to the homepage" data-translate><span inert>Δ</span></a></li><li class="language dropdown closed"><button></button><ul class="selected"></ul></li><li class="version dropdown closed"><button></button><ul class="selected"></ul></li><li class="edit"><a href="#" target="_blank" title="Edit this document on GitHub" data-translate><span inert>E</span></a></li></ul></div><div class="chm"><ul><li class="back"><button title="Go back" data-translate><span inert>◄</span></button></li><li class="forward"><button title="Go forward" data-translate><span inert>►</span></button></li><li class="zoom"><button title="Change the font size" data-translate><span inert>Z</span></button></li><li class="print"><button title="Print this document" data-translate><span inert>P</span></button></li><li class="browser"><a href="#" target="_blank" title="Open this document in the default browser (requires internet connection). Middle-click to copy the link address." data-translate><span inert>¬</span></a></li></ul></div><div class="main"><ul><li class="color"><button title="Use the dark or light scheme" data-translate><span inert>C</span></button></li><li class="settings"><button title="Open the help settings" data-translate><span inert>Ѕ</span></button></li></ul></div></div></div></div><div class="lyt_main"><div class="lyt_left" role="navigation"><div class="lyt_tab_page_toc hidden"></div><div class="lyt_tab_page_index hidden"><div class="lyt_input"><input type="search" placeholder="Search" data-translate /></div><div class="lyt_select"><select size="1" class="lyt_select_empty"><option value="-1" selected data-translate>Unfiltered</option><option value="0" data-translate>Directives</option><option value="1" data-translate>Built-in Variables</option><option value="2" data-translate>Built-in Functions</option><option value="3" data-translate>Control Flow Statements</option><option value="4" data-translate>Operators</option><option value="5" data-translate>Declarations</option><option value="6" data-translate>Built-in Classes</option><option value="7" data-translate>Built-in Methods/Properties</option><option value="99" data-translate>Ahk2Exe Compiler</option></select></div><div class="lyt_list"></div></div><div class="lyt_tab_page_search hidden"><div class="lyt_input"><input type="search" placeholder="Search" data-translate /></div><div class="lyt_list"></div><div class="lyt_checkbox"><input type="checkbox" id="highlightSearchTerms"><label for="highlightSearchTerms" data-translate><span inert>Highlight search terms</span></label><div class="lyt_updown" title="Go to previous/next occurrence" data-translate><div class="lyt_updown_up"><div class="triangle-up"></div></div><div class="lyt_updown_down"><div class="triangle-down"></div></div></div></div></div><div class="lyt_load"><div class="lds-dual-ring"></div></div><div class="lyt_quick"><button class="lyt_quick_head" title="Collapse or uncollapse the quick reference" data-translate><div class="chevron"></div><span data-translate><span inert>Quick reference</span></span></button><div class="lyt_quick_main"></div></div></div><div class="lyt_dragbar"></div><div class="lyt_right"><div class="lyt_load"><div class="lds-dual-ring"></div></div><iframe class="lyt_frame hidden" frameborder="0" src="about:blank" role="main"></iframe></div></div>';
   host.build = function() {
     const body = document.body.cloneNode(false);
     body.classList.add('lyt_body');
@@ -499,11 +499,16 @@ function setupSiteHost() {
   host.applyTranslations = function() {
     if (!site.waitForDataTranslate(host.applyTranslations)) return;
     document.querySelectorAll('[data-translate]').forEach(function(el) {
-      if (el.firstChild && el.firstChild.nodeType === 3)
+      if (el.hasDisplayText()) {
+        const text = el.getDisplayText();
+        el.setDisplayText(T(text) || text);
+      }
+      else if (el.firstChild && el.firstChild.nodeType === 3)
         el.textContent = T(el.textContent) || el.textContent;
       ['title', 'placeholder', 'aria-label'].forEach(function(attr) {
         if (!el.hasAttribute(attr)) return;
-        el.setAttribute(attr, T(el.getAttribute(attr)));
+        const val = el.getAttribute(attr);
+        el.setAttribute(attr, T(val) || val);
       });
     });
   };
@@ -2194,6 +2199,13 @@ function addExtensions() {
         target[key] = source[key];
     return target;
   };
+  Element.prototype.hasDisplayText = function() { // IE11
+    const span = this.firstElementChild;
+    if (!span) return false;
+    return (site.supportsInertAttribute)
+      ? span.textContent !== ''
+      : span.hasAttribute('data-content');
+  };
   Element.prototype.setDisplayText = function(text) { // IE11
     const span = document.createElement('span'); this.replaceChildren(span);
     if (site.supportsInertAttribute) {
@@ -2205,7 +2217,7 @@ function addExtensions() {
     return this;
   };
   Element.prototype.getDisplayText = function() { // IE11
-    const span = this.firstChild;
+    const span = this.firstElementChild;
     return (site.supportsInertAttribute) ? span.textContent : span.dataset.content;
   };
 }
